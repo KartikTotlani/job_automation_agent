@@ -1,0 +1,19 @@
+# Campaign rules and hand-maintained company boards.
+# Only boards confirmed to return live data are listed under `companies`.
+# Run `python run.py probe` to test the `candidates` list in companies_candidates.yaml and adopt the ones that respond.
+
+campaigns:
+  INDIA_PRODUCT:
+    countries: [India]
+    max_age_days: 3
+    visa: NOT_REQUIRED          # candidate is authorized to work in India
+  INTERNATIONAL:
+    countries: [UAE, Ireland, UK, Germany, Netherlands, Singapore, Australia, Canada]
+    # USA intentionally omitted (selective only). Add "USA" here to include it.
+    max_age_days: 5
+    visa: UNCLEAR               # must be verified per job in Phase 4 (sponsorship evidence)
+
+companies:
+  - {name: Postman, ats: greenhouse, token: postman, type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: CRED,    ats: lever,      token: cred,    type: FINTECH, campaigns: [INDIA_PRODUCT]}
+  - {name: Ashby,   ats: ashby,      token: ashby,   type: SAAS,    campaigns: [INTERNATIONAL]}

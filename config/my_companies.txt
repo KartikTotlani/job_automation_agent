@@ -1,0 +1,11 @@
+# Companies you want tracked. One per line, then run:  python run.py sources
+#
+# Format:  Name | careers link (optional) | india / international / both (optional) | type (optional)
+#   - Name only: the tool tries to find their Greenhouse / Lever / Ashby job board automatically.
+#   - With a careers link it is exact. Supported links: Greenhouse, Lever, Ashby, Workday.
+#   - type: PRODUCT, SAAS, FINTECH, AI, CYBER, CONSULTING, STARTUP (used for company-quality scoring)
+# Lines starting with # are ignored. Re-running is safe: companies already tracked are skipped.
+
+Feedzai | | both | FINTECH
+Qualys | | both | CYBER
+Mastercard | https://mastercard.wd1.myworkdayjobs.com/CorporateCareers | both | FINTECH

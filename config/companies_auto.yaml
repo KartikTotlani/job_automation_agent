@@ -1,0 +1,788 @@
+companies:
+- name: Groww
+  ats: greenhouse
+  token: groww
+  type: FINTECH
+  campaigns:
+  - INDIA_PRODUCT
+- name: Meesho
+  ats: lever
+  token: meesho
+  type: PRODUCT
+  campaigns:
+  - INDIA_PRODUCT
+- name: Paytm
+  ats: lever
+  token: paytm
+  type: FINTECH
+  campaigns:
+  - INDIA_PRODUCT
+- name: Navi
+  ats: ashby
+  token: navi
+  type: FINTECH
+  campaigns:
+  - INDIA_PRODUCT
+- name: Druva
+  ats: greenhouse
+  token: druva
+  type: CYBER
+  campaigns:
+  - INDIA_PRODUCT
+- name: Rubrik
+  ats: greenhouse
+  token: rubrik
+  type: CYBER
+  campaigns:
+  - INDIA_PRODUCT
+- name: CloudSEK
+  ats: greenhouse
+  token: cloudsek
+  type: CYBER
+  campaigns:
+  - INDIA_PRODUCT
+- name: Databricks
+  ats: greenhouse
+  token: databricks
+  type: AI
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Stripe
+  ats: greenhouse
+  token: stripe
+  type: FINTECH
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Cloudflare
+  ats: greenhouse
+  token: cloudflare
+  type: CYBER
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Datadog
+  ats: greenhouse
+  token: datadog
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: MongoDB
+  ats: greenhouse
+  token: mongodb
+  type: PRODUCT
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Okta
+  ats: greenhouse
+  token: okta
+  type: CYBER
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Twilio
+  ats: greenhouse
+  token: twilio
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Confluent
+  ats: ashby
+  token: confluent
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Fivetran
+  ats: greenhouse
+  token: fivetran
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Elastic
+  ats: greenhouse
+  token: elastic
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: GitLab
+  ats: greenhouse
+  token: gitlab
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Snyk
+  ats: ashby
+  token: snyk
+  type: CYBER
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Anthropic
+  ats: greenhouse
+  token: anthropic
+  type: AI
+  campaigns:
+  - INTERNATIONAL
+- name: OpenAI
+  ats: ashby
+  token: openai
+  type: AI
+  campaigns:
+  - INTERNATIONAL
+- name: Cohere
+  ats: ashby
+  token: cohere
+  type: AI
+  campaigns:
+  - INTERNATIONAL
+- name: Palantir
+  ats: lever
+  token: palantir
+  type: PRODUCT
+  campaigns:
+  - INTERNATIONAL
+- name: Intercom
+  ats: greenhouse
+  token: intercom
+  type: SAAS
+  campaigns:
+  - INTERNATIONAL
+- name: Workato
+  ats: greenhouse
+  token: workato
+  type: SAAS
+  campaigns:
+  - INTERNATIONAL
+- name: Celonis
+  ats: greenhouse
+  token: celonis
+  type: SAAS
+  campaigns:
+  - INTERNATIONAL
+- name: Contentful
+  ats: greenhouse
+  token: contentful
+  type: SAAS
+  campaigns:
+  - INTERNATIONAL
+- name: Monzo
+  ats: greenhouse
+  token: monzo
+  type: FINTECH
+  campaigns:
+  - INTERNATIONAL
+- name: Wise
+  ats: greenhouse
+  token: wise
+  type: FINTECH
+  campaigns:
+  - INTERNATIONAL
+- name: N26
+  ats: greenhouse
+  token: n26
+  type: FINTECH
+  campaigns:
+  - INTERNATIONAL
+- name: GetYourGuide
+  ats: greenhouse
+  token: getyourguide
+  type: PRODUCT
+  campaigns:
+  - INTERNATIONAL
+- name: Mollie
+  ats: ashby
+  token: mollie
+  type: FINTECH
+  campaigns:
+  - INTERNATIONAL
+- name: Careem
+  ats: greenhouse
+  token: careem
+  type: PRODUCT
+  campaigns:
+  - INTERNATIONAL
+- name: Notion
+  ats: ashby
+  token: notion
+  type: SAAS
+  campaigns:
+  - INTERNATIONAL
+- name: Ramp
+  ats: ashby
+  token: ramp
+  type: FINTECH
+  campaigns:
+  - INTERNATIONAL
+- name: Vanta
+  ats: ashby
+  token: vanta
+  type: CYBER
+  campaigns:
+  - INTERNATIONAL
+- name: Airbnb
+  ats: greenhouse
+  token: airbnb
+  type: PRODUCT
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Asana
+  ats: greenhouse
+  token: asana
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Braze
+  ats: greenhouse
+  token: braze
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Box
+  ats: greenhouse
+  token: boxinc
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Coinbase
+  ats: greenhouse
+  token: coinbase
+  type: FINTECH
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Figma
+  ats: greenhouse
+  token: figma
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Instacart
+  ats: greenhouse
+  token: instacart
+  type: PRODUCT
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Lyft
+  ats: greenhouse
+  token: lyft
+  type: PRODUCT
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Pinterest
+  ats: greenhouse
+  token: pinterest
+  type: PRODUCT
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Reddit
+  ats: greenhouse
+  token: reddit
+  type: PRODUCT
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Robinhood
+  ats: greenhouse
+  token: robinhood
+  type: FINTECH
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Samsara
+  ats: greenhouse
+  token: samsara
+  type: PRODUCT
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Sentry
+  ats: ashby
+  token: sentry
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Vercel
+  ats: greenhouse
+  token: vercel
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Webflow
+  ats: greenhouse
+  token: webflow
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Zscaler
+  ats: greenhouse
+  token: zscaler
+  type: CYBER
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Glean
+  ats: greenhouse
+  token: gleanwork
+  type: AI
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Scale AI
+  ats: greenhouse
+  token: scaleai
+  type: AI
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Dropbox
+  ats: greenhouse
+  token: dropbox
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: DoorDash
+  ats: greenhouse
+  token: doordashusa
+  type: PRODUCT
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Plaid
+  ats: ashby
+  token: plaid
+  type: FINTECH
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Gusto
+  ats: greenhouse
+  token: gusto
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: PagerDuty
+  ats: greenhouse
+  token: pagerduty
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: New Relic
+  ats: greenhouse
+  token: newrelic
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Toast
+  ats: greenhouse
+  token: toast
+  type: PRODUCT
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Amplitude
+  ats: ashby
+  token: amplitude
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Benchling
+  ats: ashby
+  token: benchling
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: CockroachDB
+  ats: greenhouse
+  token: cockroachlabs
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: ClickHouse
+  ats: ashby
+  token: clickhouse
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Writer
+  ats: ashby
+  token: writer
+  type: AI
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Coursera
+  ats: greenhouse
+  token: coursera
+  type: PRODUCT
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Udemy
+  ats: greenhouse
+  token: udemy
+  type: PRODUCT
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Spotify
+  ats: lever
+  token: spotify
+  type: PRODUCT
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Zuora
+  ats: greenhouse
+  token: zuora
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Veeva
+  ats: lever
+  token: veeva
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Smartsheet
+  ats: greenhouse
+  token: smartsheet
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Linear
+  ats: ashby
+  token: linear
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Mercury
+  ats: greenhouse
+  token: mercury
+  type: FINTECH
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Brex
+  ats: greenhouse
+  token: brex
+  type: FINTECH
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: ClickUp
+  ats: ashby
+  token: clickup
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Perplexity
+  ats: ashby
+  token: perplexity
+  type: AI
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Harvey
+  ats: ashby
+  token: harvey
+  type: AI
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: LangChain
+  ats: ashby
+  token: langchain
+  type: AI
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Supabase
+  ats: ashby
+  token: supabase
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Airbyte
+  ats: ashby
+  token: airbyte
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Hex
+  ats: ashby
+  token: hex
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: ElevenLabs
+  ats: ashby
+  token: elevenlabs
+  type: AI
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Synthesia
+  ats: ashby
+  token: synthesia
+  type: AI
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: DeepL
+  ats: ashby
+  token: deepl
+  type: AI
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Abnormal Security
+  ats: greenhouse
+  token: abnormalsecurity
+  type: CYBER
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Wiz
+  ats: greenhouse
+  token: wizinc
+  type: CYBER
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Tailscale
+  ats: greenhouse
+  token: tailscale
+  type: CYBER
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: 1Password
+  ats: ashby
+  token: 1password
+  type: CYBER
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: GoCardless
+  ats: greenhouse
+  token: gocardless
+  type: FINTECH
+  campaigns:
+  - INTERNATIONAL
+- name: Deliveroo
+  ats: greenhouse
+  token: deliveroo
+  type: PRODUCT
+  campaigns:
+  - INTERNATIONAL
+- name: Paddle
+  ats: ashby
+  token: paddle
+  type: FINTECH
+  campaigns:
+  - INTERNATIONAL
+- name: SumUp
+  ats: greenhouse
+  token: sumup
+  type: FINTECH
+  campaigns:
+  - INTERNATIONAL
+- name: Wayflyer
+  ats: ashby
+  token: wayflyer
+  type: FINTECH
+  campaigns:
+  - INTERNATIONAL
+- name: Tines
+  ats: greenhouse
+  token: tines
+  type: CYBER
+  campaigns:
+  - INTERNATIONAL
+- name: Workhuman
+  ats: ashby
+  token: workhuman
+  type: SAAS
+  campaigns:
+  - INTERNATIONAL
+- name: Qonto
+  ats: lever
+  token: qonto
+  type: FINTECH
+  campaigns:
+  - INTERNATIONAL
+- name: Algolia
+  ats: greenhouse
+  token: algolia
+  type: SAAS
+  campaigns:
+  - INTERNATIONAL
+- name: Contentsquare
+  ats: lever
+  token: contentsquare
+  type: SAAS
+  campaigns:
+  - INTERNATIONAL
+- name: Doctolib
+  ats: greenhouse
+  token: doctolib
+  type: PRODUCT
+  campaigns:
+  - INTERNATIONAL
+- name: Pennylane
+  ats: ashby
+  token: pennylane
+  type: FINTECH
+  campaigns:
+  - INTERNATIONAL
+- name: Photoroom
+  ats: ashby
+  token: photoroom
+  type: AI
+  campaigns:
+  - INTERNATIONAL
+- name: Trade Republic
+  ats: greenhouse
+  token: traderepublic
+  type: FINTECH
+  campaigns:
+  - INTERNATIONAL
+- name: Pleo
+  ats: ashby
+  token: pleo
+  type: FINTECH
+  campaigns:
+  - INTERNATIONAL
+- name: Lunar
+  ats: ashby
+  token: lunar
+  type: FINTECH
+  campaigns:
+  - INTERNATIONAL
+- name: Typeform
+  ats: greenhouse
+  token: typeform
+  type: SAAS
+  campaigns:
+  - INTERNATIONAL
+- name: Miro
+  ats: ashby
+  token: miro
+  type: SAAS
+  campaigns:
+  - INTERNATIONAL
+- name: Airwallex
+  ats: ashby
+  token: airwallex
+  type: FINTECH
+  campaigns:
+  - INTERNATIONAL
+- name: Tamara
+  ats: greenhouse
+  token: tamara
+  type: FINTECH
+  campaigns:
+  - INTERNATIONAL
+- name: Nium
+  ats: lever
+  token: nium
+  type: FINTECH
+  campaigns:
+  - INTERNATIONAL
+- name: Xendit
+  ats: greenhouse
+  token: xendit
+  type: FINTECH
+  campaigns:
+  - INTERNATIONAL
+- name: InMobi
+  ats: greenhouse
+  token: inmobi
+  type: PRODUCT
+  campaigns:
+  - INDIA_PRODUCT
+- name: Mindtickle
+  ats: lever
+  token: mindtickle
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+- name: Tekion
+  ats: ashby
+  token: tekion
+  type: SAAS
+  campaigns:
+  - INDIA_PRODUCT
+- name: Zeta
+  ats: lever
+  token: zeta
+  type: FINTECH
+  campaigns:
+  - INDIA_PRODUCT
+- name: Pocket FM
+  ats: lever
+  token: pocketfm
+  type: PRODUCT
+  campaigns:
+  - INDIA_PRODUCT
+- name: Sarvam AI
+  ats: ashby
+  token: sarvam
+  type: AI
+  campaigns:
+  - INDIA_PRODUCT
+- name: Observe.AI
+  ats: greenhouse
+  token: observeai
+  type: AI
+  campaigns:
+  - INDIA_PRODUCT
+- name: Feedzai
+  ats: greenhouse
+  token: feedzai
+  type: FINTECH
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL
+- name: Mastercard
+  ats: workday
+  token: mastercard/wd1/CorporateCareers
+  type: FINTECH
+  campaigns:
+  - INDIA_PRODUCT
+  - INTERNATIONAL

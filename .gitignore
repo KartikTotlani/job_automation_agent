@@ -1,0 +1,21 @@
+# Secrets and personal data - never commit
+.env
+data/
+*.db
+*.sqlite
+profile/*.pdf
+profile/candidate_facts.yaml
+profile/resume_bullets.yaml
+profile/links.yaml
+profile/standing_answers.yaml
+output/
+resumes/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Playwright
+.playwright/

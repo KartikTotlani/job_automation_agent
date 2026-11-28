@@ -1,0 +1,140 @@
+# More UNVERIFIED board-token guesses. `python run.py probe --adopt` tries Greenhouse, Lever and Ashby for each and
+# keeps only those that respond with at least one job. Wrong guesses are harmless (404 = skipped).
+# All get both campaigns; each job is routed by its own country, so a company without an India office simply yields nothing there.
+candidates:
+  # ---- global product / SaaS / data / AI (Greenhouse, Lever, Ashby likely) ----
+  - {name: Airbnb,        token: airbnb,         type: PRODUCT, campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Asana,         token: asana,          type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Braze,         token: braze,          type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Box,           token: boxinc,         type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Coinbase,      token: coinbase,       type: FINTECH, campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Figma,         token: figma,          type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Instacart,     token: instacart,      type: PRODUCT, campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Lyft,          token: lyft,           type: PRODUCT, campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Pinterest,     token: pinterest,      type: PRODUCT, campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Reddit,        token: reddit,         type: PRODUCT, campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Robinhood,     token: robinhood,      type: FINTECH, campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Samsara,       token: samsara,        type: PRODUCT, campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Sentry,        token: sentry,         type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Vercel,        token: vercel,         type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Webflow,       token: webflow,        type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Zscaler,       token: zscaler,        type: CYBER,   campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: SentinelOne,   token: sentinelone,    type: CYBER,   campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Glean,         token: gleanwork,      type: AI,      campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Scale AI,      token: scaleai,        type: AI,      campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Dropbox,       token: dropbox,        type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: DoorDash,      token: doordashusa,    type: PRODUCT, campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Plaid,         token: plaid,          type: FINTECH, campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Gusto,         token: gusto,          type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: HashiCorp,     token: hashicorp,      type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: PagerDuty,     token: pagerduty,      type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: New Relic,     token: newrelic,       type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Toast,         token: toast,          type: PRODUCT, campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Zendesk,       token: zendesk,        type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Grammarly,     token: grammarly,      type: AI,      campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Amplitude,     token: amplitude,      type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Benchling,     token: benchling,      type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: CockroachDB,   token: cockroachlabs,  type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: ClickHouse,    token: clickhouse,     type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: dbt Labs,      token: dbtlabsinc,     type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Weights and Biases, token: wandb,     type: AI,      campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Writer,        token: writer,         type: AI,      campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Coursera,      token: coursera,       type: PRODUCT, campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Udemy,         token: udemy,          type: PRODUCT, campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Shopify,       token: shopify,        type: PRODUCT, campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Spotify,       token: spotify,        type: PRODUCT, campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Zuora,         token: zuora,          type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Veeva,         token: veeva,          type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Smartsheet,    token: smartsheet,     type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Rippling,      token: rippling,       type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Retool,        token: retool,         type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Linear,        token: linear,         type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Mercury,       token: mercury,        type: FINTECH, campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Brex,          token: brex,           type: FINTECH, campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: ClickUp,       token: clickup,        type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Perplexity,    token: perplexity,     type: AI,      campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Harvey,        token: harvey,         type: AI,      campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: LangChain,     token: langchain,      type: AI,      campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Supabase,      token: supabase,       type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Airbyte,       token: airbyte,        type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Hex,           token: hex,            type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: ElevenLabs,    token: elevenlabs,     type: AI,      campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Synthesia,     token: synthesia,      type: AI,      campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: DeepL,         token: deepl,          type: AI,      campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Abnormal Security, token: abnormalsecurity, type: CYBER, campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Wiz,           token: wizinc,         type: CYBER,   campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Tailscale,     token: tailscale,      type: CYBER,   campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: 1Password,     token: 1password,      type: CYBER,   campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Tenable,       token: tenable,        type: CYBER,   campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Rapid7,        token: rapid7,         type: CYBER,   campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Qualys,        token: qualys,         type: CYBER,   campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: CrowdStrike,   token: crowdstrike,    type: CYBER,   campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Splunk,        token: splunk,         type: SAAS,    campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  - {name: Canva,         token: canva,          type: PRODUCT, campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  # ---- Europe / UK / Ireland ----
+  - {name: Checkout.com,  token: checkoutcom,    type: FINTECH, campaigns: [INTERNATIONAL]}
+  - {name: GoCardless,    token: gocardless,     type: FINTECH, campaigns: [INTERNATIONAL]}
+  - {name: Deliveroo,     token: deliveroo,      type: PRODUCT, campaigns: [INTERNATIONAL]}
+  - {name: Paddle,        token: paddle,         type: FINTECH, campaigns: [INTERNATIONAL]}
+  - {name: SumUp,         token: sumup,          type: FINTECH, campaigns: [INTERNATIONAL]}
+  - {name: Wayflyer,      token: wayflyer,       type: FINTECH, campaigns: [INTERNATIONAL]}
+  - {name: Tines,         token: tines,          type: CYBER,   campaigns: [INTERNATIONAL]}
+  - {name: Workhuman,     token: workhuman,      type: SAAS,    campaigns: [INTERNATIONAL]}
+  - {name: Qonto,         token: qonto,          type: FINTECH, campaigns: [INTERNATIONAL]}
+  - {name: Algolia,       token: algolia,        type: SAAS,    campaigns: [INTERNATIONAL]}
+  - {name: Contentsquare, token: contentsquare,  type: SAAS,    campaigns: [INTERNATIONAL]}
+  - {name: Doctolib,      token: doctolib,       type: PRODUCT, campaigns: [INTERNATIONAL]}
+  - {name: Pennylane,     token: pennylane,      type: FINTECH, campaigns: [INTERNATIONAL]}
+  - {name: Photoroom,     token: photoroom,      type: AI,      campaigns: [INTERNATIONAL]}
+  - {name: Trade Republic, token: traderepublic, type: FINTECH, campaigns: [INTERNATIONAL]}
+  - {name: Solaris,       token: solaris,        type: FINTECH, campaigns: [INTERNATIONAL]}
+  - {name: Personio,      token: personio,       type: SAAS,    campaigns: [INTERNATIONAL]}
+  - {name: Pleo,          token: pleo,           type: FINTECH, campaigns: [INTERNATIONAL]}
+  - {name: Lunar,         token: lunar,          type: FINTECH, campaigns: [INTERNATIONAL]}
+  - {name: Vinted,        token: vinted,         type: PRODUCT, campaigns: [INTERNATIONAL]}
+  - {name: Typeform,      token: typeform,       type: SAAS,    campaigns: [INTERNATIONAL]}
+  - {name: Miro,          token: miro,           type: SAAS,    campaigns: [INTERNATIONAL]}
+  - {name: Mambu,         token: mambu,          type: FINTECH, campaigns: [INTERNATIONAL]}
+  - {name: Adjust,        token: adjust,         type: SAAS,    campaigns: [INTERNATIONAL]}
+  - {name: Unity,         token: unity,          type: PRODUCT, campaigns: [INDIA_PRODUCT, INTERNATIONAL]}
+  # ---- Singapore / UAE ----
+  - {name: Airwallex,     token: airwallex,      type: FINTECH, campaigns: [INTERNATIONAL]}
+  - {name: Grab,          token: grab,           type: PRODUCT, campaigns: [INTERNATIONAL]}
+  - {name: Tamara,        token: tamara,         type: FINTECH, campaigns: [INTERNATIONAL]}
+  - {name: Nium,          token: nium,           type: FINTECH, campaigns: [INTERNATIONAL]}
+  - {name: Xendit,        token: xendit,         type: FINTECH, campaigns: [INTERNATIONAL]}
+  # ---- India product / SaaS / AI / fintech (more guesses) ----
+  - {name: InMobi,        token: inmobi,         type: PRODUCT, campaigns: [INDIA_PRODUCT]}
+  - {name: Innovaccer,    token: innovaccer,     type: AI,      campaigns: [INDIA_PRODUCT]}
+  - {name: Icertis,       token: icertis,        type: SAAS,    campaigns: [INDIA_PRODUCT]}
+  - {name: Mindtickle,    token: mindtickle,     type: SAAS,    campaigns: [INDIA_PRODUCT]}
+  - {name: Unacademy,     token: unacademy,      type: PRODUCT, campaigns: [INDIA_PRODUCT]}
+  - {name: Dream Sports,  token: dreamsports,    type: PRODUCT, campaigns: [INDIA_PRODUCT]}
+  - {name: Cashfree,      token: cashfree,       type: FINTECH, campaigns: [INDIA_PRODUCT]}
+  - {name: Yellow.ai,     token: yellowai,       type: AI,      campaigns: [INDIA_PRODUCT]}
+  - {name: LeadSquared,   token: leadsquared,    type: SAAS,    campaigns: [INDIA_PRODUCT]}
+  - {name: Gupshup,       token: gupshup,        type: SAAS,    campaigns: [INDIA_PRODUCT]}
+  - {name: Tekion,        token: tekion,         type: SAAS,    campaigns: [INDIA_PRODUCT]}
+  - {name: Licious,       token: licious,        type: PRODUCT, campaigns: [INDIA_PRODUCT]}
+  - {name: Zeta,          token: zeta,           type: FINTECH, campaigns: [INDIA_PRODUCT]}
+  - {name: ShareChat,     token: sharechat,      type: PRODUCT, campaigns: [INDIA_PRODUCT]}
+  - {name: Cars24,        token: cars24,         type: PRODUCT, campaigns: [INDIA_PRODUCT]}
+  - {name: Spinny,        token: spinny,         type: PRODUCT, campaigns: [INDIA_PRODUCT]}
+  - {name: Udaan,         token: udaan,          type: PRODUCT, campaigns: [INDIA_PRODUCT]}
+  - {name: PharmEasy,     token: pharmeasy,      type: PRODUCT, campaigns: [INDIA_PRODUCT]}
+  - {name: Lenskart,      token: lenskart,       type: PRODUCT, campaigns: [INDIA_PRODUCT]}
+  - {name: Nykaa,         token: nykaa,          type: PRODUCT, campaigns: [INDIA_PRODUCT]}
+  - {name: Scaler,        token: scaler,         type: PRODUCT, campaigns: [INDIA_PRODUCT]}
+  - {name: Pocket FM,     token: pocketfm,       type: PRODUCT, campaigns: [INDIA_PRODUCT]}
+  - {name: Kuku FM,       token: kukufm,         type: PRODUCT, campaigns: [INDIA_PRODUCT]}
+  - {name: Setu,          token: setu,           type: FINTECH, campaigns: [INDIA_PRODUCT]}
+  - {name: Money View,    token: moneyview,      type: FINTECH, campaigns: [INDIA_PRODUCT]}
+  - {name: KreditBee,     token: kreditbee,      type: FINTECH, campaigns: [INDIA_PRODUCT]}
+  - {name: Lendingkart,   token: lendingkart,    type: FINTECH, campaigns: [INDIA_PRODUCT]}
+  - {name: ClearTax,      token: cleartax,       type: FINTECH, campaigns: [INDIA_PRODUCT]}
+  - {name: Darwinbox,     token: darwinbox,      type: SAAS,    campaigns: [INDIA_PRODUCT]}
+  - {name: Sarvam AI,     token: sarvam,         type: AI,      campaigns: [INDIA_PRODUCT]}
+  - {name: Krutrim,       token: krutrim,        type: AI,      campaigns: [INDIA_PRODUCT]}
+  - {name: Observe.AI,    token: observeai,      type: AI,      campaigns: [INDIA_PRODUCT]}
+  - {name: Exotel,        token: exotel,         type: SAAS,    campaigns: [INDIA_PRODUCT]}
+  - {name: Zoho,          token: zoho,           type: SAAS,    campaigns: [INDIA_PRODUCT]}

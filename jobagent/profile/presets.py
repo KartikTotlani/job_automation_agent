@@ -1,0 +1,37 @@
+"""Role presets for the setup wizard. Each preset = job-title patterns (regex) + tags used to pick the right resume bullets."""
+FRONTEND = [r"\bfront[- ]?end", r"\bui\s+engineer", r"\bweb\s+developer"]
+MOBILE = [r"\b(ios|android)\b", r"\bmobile\s+(engineer|developer)", r"\bflutter\b", r"\breact\s+native"]
+
+ROLE_PRESETS = {
+    "data_engineer": {"label": "Data Engineer",
+                      "patterns": [r"\bdata\s+engineer", r"\bdata\s+platform", r"\banalytics\s+engineer", r"\betl\s+developer", r"\bbig\s+data"],
+                      "tags": ["etl", "data-engineering", "database", "python", "snowflake", "databricks", "pyspark", "cloud"]},
+    "data_analyst": {"label": "Data / BI Analyst",
+                     "patterns": [r"\bdata\s+analyst", r"\bbi\s+(developer|analyst|engineer)", r"\bbusiness\s+intelligence",
+                                  r"\banalytics\s+(analyst|consultant)", r"\bbusiness\s+analyst", r"\breporting\s+analyst"],
+                     "tags": ["database", "reporting", "power-bi", "python"]},
+    "data_scientist": {"label": "Data Scientist",
+                       "patterns": [r"\bdata\s+scientist", r"\bapplied\s+scientist", r"\bresearch\s+scientist"],
+                       "tags": ["ml", "python", "research", "database"]},
+    "ml_ai": {"label": "ML / AI Engineer",
+              "patterns": [r"\b(applied\s+)?ai\s+(engineer|developer)", r"\b(ml|machine\s+learning)\s+(engineer|developer)",
+                           r"\bgen\s?ai\b", r"\bgenerative\s+ai\b", r"\bllm\b", r"\bnlp\s+engineer", r"\bmlops\b"],
+              "tags": ["ml", "llm", "rag", "ai-agents", "python"]},
+    "backend": {"label": "Backend Engineer",
+                "patterns": [r"\bbackend\s+(engineer|developer)", r"\bback-end", r"\bserver[- ]side"],
+                "tags": ["backend", "api", "database", "python"]},
+    "fullstack": {"label": "Full-stack Engineer", "patterns": [r"\bfull[- ]?stack"], "tags": ["backend", "api", "database"]},
+    "frontend": {"label": "Frontend Engineer", "patterns": FRONTEND, "tags": ["api"]},
+    "software_engineer": {"label": "Software Engineer (general)",
+                          "patterns": [r"\bsoftware\s+(engineer|developer)", r"\bsde\b"],
+                          "tags": ["backend", "api", "database", "python"], "generic_swe": True},
+    "devops_cloud": {"label": "DevOps / Cloud Engineer",
+                     "patterns": [r"\b(devops|site reliability|sre)\b", r"\bcloud\s+engineer", r"\binfrastructure engineer", r"\bplatform\s+engineer"],
+                     "tags": ["cloud", "backend", "oci"]},
+    "security": {"label": "Security Engineer",
+                 "patterns": [r"\bsecurity\s+(engineer|analyst)", r"\bcyber\s?security", r"\bapplication\s+security|\bappsec\b"],
+                 "tags": ["security", "ctf", "threat-intelligence", "ids"]},
+    "mobile": {"label": "Mobile Engineer", "patterns": MOBILE, "tags": ["api"]},
+    "qa": {"label": "QA / Test Engineer", "patterns": [r"\bqa\s+engineer", r"\bsdet\b", r"\btest\s+(automation\s+)?engineer", r"\bquality\s+engineer"],
+           "tags": ["api"]},
+}
